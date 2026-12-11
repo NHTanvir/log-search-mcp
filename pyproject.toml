@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-search-mcp"
+version = "0.1.0"
+description = "Log analysis MCP server: lets Claude and other AI assistants search log files, count levels and group repeated errors. Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["mcp", "mcp-server", "model-context-protocol", "python", "ai-agents", "claude", "claude-code", "cursor", "developer-tools", "logs", "log-analysis", "log-viewer", "debugging", "observability", "devops"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/NHTanvir/log-search-mcp"
+
+[project.scripts]
+log-search-mcp = "log_search_mcp:main"
+
+[tool.setuptools]
+py-modules = ["log_search_mcp"]
